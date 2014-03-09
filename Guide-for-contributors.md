@@ -39,3 +39,4 @@ Then you can use `publish-doc`, which will update the `docs` directory in the `g
 
     git push origin gh-pages
 
+**Note:** The build scripts still need to be ported to Unix. Currently, only the PowerShell scripts work. If you want to contribute to the library and are using a Unix system, please port the build scripts first or [create an issue here on GitHub](https://github.com/FACT-Finder/FACT-Finder-PHP-Library-Demo/issues).
