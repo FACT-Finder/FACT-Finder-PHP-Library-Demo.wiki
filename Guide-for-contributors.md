@@ -17,7 +17,7 @@ There is one addition: because we generate the documentation in the form of anno
 
 ## Using the repository
 
-With the demo we don't follow as strict a branching model as for the library. You may make small changes directly to the `master` branch as long as you don't push to `origin` before making sure the demo still works stably. For larger changes, feel free to create an arbitrary branch for your work. There is also a generic `development` branch which can be used for that purpose.
+With the demo we don't follow as strict a branching model as for the library. You may make small changes directly to the `master` branch as long as you don't push to `origin` before making sure the demo still works stably. For larger changes, feel free to create an arbitrary branch for your work. Or you could create a generic `development` branch which can be used for that purpose.
 
 We use GitHub Pages to host the annotated source code, so we have a `gh-pages` branches, which contains only the `docs` directory. There is no need to touch this branch manually, though. See below for the relevant build scripts.
 
